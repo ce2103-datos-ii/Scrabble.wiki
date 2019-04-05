@@ -1,5 +1,5 @@
 Estructuras de Datos Desarrolladas.
-### Lista Enlazada
+## Lista Enlazada
 <p align="center">
 <a href = ""><img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1537556113/Dots/sl1-simple-list.png" width="400"/>
 </p>
@@ -95,7 +95,8 @@ public class List {
 }
 ```
 
-### HashMap
+
+## HashMap
 <p align="center">
 <a href = ""><img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1537556113/Dots/f07f4-howhashmapworksinternallyinjava.png" width="400"/>
 </p>
