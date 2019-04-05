@@ -60,7 +60,8 @@ Cliente
     Actualizar malla del jugador mientras pone fichas
     Mandar palabra creada al servidor por una lista enlazada
     Interfaz gráfica con malla de juego y instrucciones del juego
-        
+    Mostrar puntaje obtenido por la palabra creada
+    
 ```
 
 
