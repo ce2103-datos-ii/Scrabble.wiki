@@ -95,7 +95,7 @@ public class List {
 }
 ```
 
-## 3. HashMap
+### HashMap
 <p align="center">
 <a href = ""><img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1537556113/Dots/f07f4-howhashmapworksinternallyinjava.png" width="400"/>
 </p>
