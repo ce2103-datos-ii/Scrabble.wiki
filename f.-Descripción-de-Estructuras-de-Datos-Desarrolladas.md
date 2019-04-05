@@ -95,6 +95,66 @@ public class List {
 }
 ```
 
+## Cola de Jugadores.
+
+<p align="center">
+<a href = ""><img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1537556113/Dots/5a99cfaded42e-cola.png" width="400"/>
+</p>
+
+**Descripción:** La cola de jugadores o Queue, estas listas tienen comportamiento FIFO (First in First Out).
+
+**Implementación:** Para implementar la cola se va crear las dos operaciones necesarias de las listas de cola enqueue y dequeue estas van a servir para hacer que los clientes entren en cola hasta que termine el juego que esta en proceso o hasta que entre un segundo jugador, cuando se cumplen los dos casos se van a remover de la lista los primeros usuarios en entrar y se van a ingresar al juego. 
+
+
+```java
+public class QueueNode 
+{ 
+	public int port; 
+	public QueueNode next; 
+	
+	public QueueNode(int port) { 
+		this.port = port; 
+		this.next = null; 
+	} 
+} 
+
+public class Queue 
+{ 
+	public QueueNode front;
+	public QueueNode rear; 
+	
+	public Queue() { 
+		this.front = null;
+		this.rear = null; 
+	} 
+	
+	public void enqueue(int port) { 
+		QueueNode queue = new QueueNode(port); 
+	 
+		if (this.rear == null) { 
+		this.front = queue;
+		this.rear = queue;
+		} 
+
+		this.rear.next = queue; 
+		this.rear = queue; 
+	} 
+	
+	public QueueNode dequeue() { 
+		if (this.front == null) 
+		return null; 
+	
+		QueueNode queue = this.front; 
+		this.front = this.front.next; 
+	
+		if (this.front == null) 
+		this.rear = null; 
+		return queue; 
+		
+	} 
+} 
+```
+
 
 ## HashMap
 <p align="center">
