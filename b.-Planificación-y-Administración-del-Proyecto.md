@@ -46,7 +46,11 @@
     Como usuario, deseo poder verificar si la palabra creada existe por medio de un experto en palabras
 ```
 
-### 3. Plan de iteraciones en forma dedesarrollo incremental. 
+### 3. Plan de iteraciones en forma dedesarrollo incremental.
+
+<a href = ""><img src="https://res.cloudinary.com/dbxmfax2g/image/upload/v1554507257/Plan_de_Iteraciones_Proyecto_1_Datos_2.png" />
+
+ 
 
 ### 4. Descomposición de cada user story en tareas.
 ```
