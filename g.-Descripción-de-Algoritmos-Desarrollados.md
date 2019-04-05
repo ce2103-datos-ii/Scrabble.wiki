@@ -3,5 +3,3 @@ Se creó un algoritmo para poder escribir un string desde una lista enlazada con
 
 ### Linked List to String
 Se creó un algoritmo para poder pasar de una lista enlazada de strings a una palabra combinando todos los elementos de esta.
-
-### Cola de Jugadores
