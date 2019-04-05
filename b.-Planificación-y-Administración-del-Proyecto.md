@@ -56,16 +56,20 @@
 ```
 Servidor
     Reconocer palabras
+    Guardar el diccionario en un archivo
     Actualizar la malla de juego a todos los jugadores conectados
     Mandar Puntuación por palabra creada
     Mandar fichas de juego a los jugadores
     Mandar ganador de la partida
+    Conectarse con el cliente por medio de un socket
+    Mandarle un SMS al experto en palabras y agregarla al diccionario si la palabra existe
 Cliente
     Actualizar malla del jugador mientras pone fichas
     Mandar palabra creada al servidor por una lista enlazada
-    Interfaz gráfica con malla de juego y instrucciones del juego
+    Actualizar matriz de juego cuando se termine el turno
+    Interfaz gráfica con malla de juego, cola de jugadores e instrucciones del juego
     Mostrar puntaje obtenido por la palabra creada
-    
+    Poder crear o unirse a una partida por medio de un código (Cola de jugadores)
 ```
 
 
