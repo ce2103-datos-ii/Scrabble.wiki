@@ -1,1 +1,3 @@
-- 
+- Scrabble es un juego en el que los jugadores tienen una malla de juego en la que pueden poner fichas y crear palabras, se puede jugar con un mínimo de dos jugadores y un máximo de 4. El jugador puede poner fichas en cualquier lugar de la malla siempre y cuando esta no esté con una ficha que puso otro jugador o el mismo jugador en un turno anterior. Todos los jugadores van a tener el mismo número de fichas y estas se van a remplazar cuando las usen.
+
+Scrabble se va manejar como un juego cliente servidor. El servidor va ser el encargado de repartir fichas a los jugadores, verificar si la palabra existe y ordenar los turnos de los jugadores. La mayor parte de la lógica del juego va estar localizada en el servidor. El cliente está a cargo de dale información al usuario como puntaje obtenido, fichas disponibles, instrucciones, entre otros.
